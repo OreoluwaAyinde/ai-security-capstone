@@ -34,23 +34,23 @@ Tools Used
 
 
 
-\## Project Components
+Project Components
 
 
 
-\### 1. Baseline Model
+\ 1. Baseline Model
 
 A CNN model was trained on the MNIST dataset to classify handwritten digits.
 
 
 
-\### 2. Adversarial Attack
+\ 2. Adversarial Attack
 
 FGSM was used to add small perturbations to images, causing a major drop in model accuracy.
 
 
 
-\### 3. Defense Technique
+\ 3. Defense Technique
 
 Adversarial training was used to retrain the model on adversarial examples and improve resistance to attacks.
 
@@ -60,7 +60,7 @@ Adversarial training was used to retrain the model on adversarial examples and i
 
 
 
-\## Results
+\ Results
 
 
 
@@ -80,7 +80,7 @@ Adversarial training was used to retrain the model on adversarial examples and i
 
 
 
-\## Files Included
+\ Files Included
 
 
 
@@ -96,7 +96,7 @@ Adversarial training was used to retrain the model on adversarial examples and i
 
 
 
-\## How to Run
+\ How to Run
 
 
 
