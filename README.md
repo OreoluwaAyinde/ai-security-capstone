@@ -1,8 +1,8 @@
-\# AI Security Capstone
+AI Security Capstone
 
 
 
-\## Overview
+Overview
 
 This project demonstrates how machine learning systems can be attacked and defended using adversarial machine learning techniques. A convolutional neural network (CNN) was trained on the MNIST handwritten digit dataset using PyTorch.
 
@@ -16,7 +16,7 @@ The project then applied a Fast Gradient Sign Method (FGSM) adversarial attack t
 
 
 
-\## Tools Used
+Tools Used
 
 \- Python 3.12
 
